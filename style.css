@@ -1,6 +1,6 @@
 :root {
   font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
-  line-height: 1.5;
+  line-height: 1.2;
   font-weight: 400;
 
   color-scheme: light dark;
@@ -24,26 +24,23 @@ body {
 
 header {
   background-color: white;
-  text-align: center;
 }
 
 .logo {
   height: 3rem;
-  padding: 2rem;
+  padding: 3rem;
 }
 
 header h2 {
-  margin: 0;
   font-size: 2rem;
   color: #FDC913;
   font-family: Satisfy;
+  margin: 0;
 }
 
 header h1 {
-  margin: 0 auto;
-  width: 35%;
-  color: black;
-  font-family: Barlow;
+  color: white;
+  font-family: Roboto Condensed;
   font-weight: 100;
   font-size: 5rem;
 }
@@ -64,6 +61,14 @@ header a {
 
 .banner {
   width: 100%;
+}
+
+.yer {
+  position: absolute;
+  width: 35%;
+  text-align: center;
+  left: 50%;
+  transform: translate(-50%, 0);
 }
 
 header nav {
