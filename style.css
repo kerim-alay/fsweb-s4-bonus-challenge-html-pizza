@@ -280,13 +280,133 @@ ul button {
 }
 
 footer {
+  position: relative;
   background-color: #292929;
   height: 560px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
-@media (prefers-color-scheme: light) {
-  :root {
-    color: #213547;
-    background-color: #ffffff;
-  }
+.fup {
+  position: relative;
+  width: 1072px;
+  height: 390px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.fup p {
+  font-family: Barlow;
+  font-weight: 500;
+  font-size: 24px;
+}
+
+.info {
+  position: relative;
+  width: 660px;
+  height: 390px;
+}
+
+.info ul {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.info li {
+  font-family: Barlow;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.adres {
+  position: relative;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 305px;
+  height: 315px;
+  display: inline-block;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.adres ul {
+  height: 175px;
+  width: 100%;
+}
+
+.menu {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 305px;
+  height: 320px;
+  display: flex;
+  flex-direction: column;
+}
+
+.menu ul {
+  width: 100%;
+  height: 240px;
+}
+
+.insta {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 350px;
+  height: 330px;
+}
+
+.insta ul {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  width: 100%;
+  height: 220px;
+  gap: 15px;
+}
+
+.insta img {
+  width: 105px;
+  height: 105px;
+  object-fit: cover;
+}
+
+.fdown {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 90px;
+  border-top: 1px solid #FFFFFF26;
+  display: flex;
+  justify-content: center;
+  align-items: center
+}
+
+.copyright {
+  display: flex;
+  justify-content: space-between;
+  width: 1072px;
+  height: 27px;
+}
+
+.copyright p {
+  font-family: Barlow;
+  font-weight: 400;
+}
+
+.copyright img {
+  width: 18px;
+  height: 18px;
+}
+
+@media () {
+  
 }
