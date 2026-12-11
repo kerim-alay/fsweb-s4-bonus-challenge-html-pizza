@@ -32,19 +32,17 @@ header {
   height: 100vh;
 }
 
-.logo {
-  margin: 60px auto;
-}
-
 .group0 {
   position: absolute;
   left: 50%;
   transform: translate(-50%, 0);
-  width: 35%;
+  width: 600px;
   text-align: center;
+  margin: 60px 0 0;
 }
 
 .group0 p {
+  margin: 60px auto 0;
   font-size: 2rem;
   color: #FDC913;
   font-family: Satisfy;
@@ -57,11 +55,12 @@ header {
   font-size: 86px;
   line-height: 92px;
   letter-spacing: 1.5px;
-  margin: 0 auto 50px;
+  margin: 0 auto 15px;
 }
 
 .aciktim {
-  padding: 16px 60px;
+  display: inline-block;
+  padding: 17px 64px;
   border-radius: 50px;
   background-color: #FDC913;
 }
@@ -94,7 +93,7 @@ header a {
 .hdown a {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 16px;
   font-size: 18px;
   font-weight: 500;
   color: black;
@@ -117,6 +116,8 @@ header a {
 }
 
 .group1 {
+  display: inline-block;
+  flex-direction: column;
   top: 45px;
   left: 40px;
   position: absolute;
@@ -128,6 +129,7 @@ header a {
   font-size: 68px;
   line-height: 72px;
   width: 290px;
+  margin: 0 0 15px;
 }
 
 .group1 p {
@@ -187,7 +189,7 @@ header a {
   font-weight: 600;
   font-size: 14px;
   color: #CE2829;
-  margin: 30px 0;
+  margin: 30px 0 0;
 }
 
 .ara {
@@ -428,9 +430,95 @@ footer {
   height: 18px;
 }
 
-@media (max-width: 540px) {
+@media (max-width: 768px) {
+
+  body {
+    width: 100vw;
+  }
+
   header {
     background-color: #CE2829;
-    height: 1080px;
+    width: 100%;
+    height: 100vh;
+    position: relative;
   }
+
+  .banner {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 35%;
+    object-fit: cover;
+    object-position: top;
+  }
+
+  .group0 {
+    width: 400px;
+    height: 50%;
+    margin-top: 10vh;
+  }
+
+  .group0 p {
+    display: none;
+  }
+
+  .group0 h1 {
+    margin: 3vh auto;
+  }
+
+  .aciktim {
+    font-weight: 600;
+    font-size: 24px;
+  }
+
+  .hdown {
+    height: 25vh;
+  }
+
+  .hdown div {
+    width: 75%;
+    height: 70%;
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+
+  .hdown a {
+    width: 40%;
+  }
+
+  .cards {
+    flex-direction: column;
+    width: 78%;
+    height: 84%;
+    gap: 16px;
+  }
+
+  .cards img {
+    width: 100%;
+    height: 31vh;
+  }
+
+  .group1 {
+    top: 35px;
+    left: 35px;
+    height: 250px;
+  }
+
+  .cards2 {
+    width: 100%;
+    justify-content: flex-start;
+    gap: 16px;
+  }
+
+  .cards2 img {
+    height: 25vh;
+  }
+
+  .group2 {
+    top: 55px;
+  }
+
+  .group3 {
+    top: 55px;
+  }  
 }
