@@ -27,37 +27,47 @@ body {
 
 header {
   background-color: white;
+  width: 100%;
+  font-family: Barlow;
 }
 
 .logo {
-  height: 3rem;
-  padding: 3rem;
+  margin: 60px auto;
 }
 
-header h2 {
+.group0 {
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%, 0);
+  width: 35%;
+  text-align: center;
+}
+
+.group0 p {
   font-size: 2rem;
   color: #FDC913;
   font-family: Satisfy;
-  margin: 0;
+  font-weight: 400;
 }
 
-header h1 {
+.group0 h1 {
   font-family: Roboto Condensed;
-  font-weight: 100;
-  font-size: 5rem;
+  font-weight: 300;
+  font-size: 86px;
+  line-height: 92px;
+  letter-spacing: 1.5px;
   margin: 0 auto 50px;
 }
 
 .aciktim {
-  padding: 1rem 4rem;
-  border-radius: 2rem;
+  padding: 16px 60px;
+  border-radius: 50px;
   background-color: #FDC913;
 }
 
 header a {
-  font-size: 1.2rem;
+  font-size: 18px;
   font-weight: 500;
-  font-family: Barlow;
   color: black;
 }
 
@@ -65,26 +75,23 @@ header a {
   width: 100%;
 }
 
-.group0 {
-  position: absolute;
-  width: 35%;
-  text-align: center;
-  left: 50%;
-  transform: translate(-50%, 0);
+header .hdown {
+  height: 95px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 header nav {
-  height: 3rem;
-  padding: 20px;
+  width: 1072px;
   display: flex;
-  justify-content: center;
-  gap: 3.5rem;
+  justify-content: space-between;
 }
 
 header nav a {
   display: flex;
   align-items: center;
-  gap: 1rem;
+  gap: 20px;
 }
 
 .cards {
@@ -317,6 +324,15 @@ footer {
   font-family: Barlow;
   font-size: 18px;
   font-weight: 400;
+  display: flex;
+  gap: 16px;
+  line-height: 32px;
+}
+
+.info li img {
+  width: 28px;
+  height: 28px;
+  object-fit: cover; 
 }
 
 .adres {
