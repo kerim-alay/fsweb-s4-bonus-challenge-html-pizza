@@ -208,9 +208,10 @@ header a {
   font-family: Barlow;
   font-weight: 600;
   font-size: 42px;
+  line-height: 55px;
 }
 
-ul {
+main ul {
   display: flex;
   flex-direction: row;
   justify-content: space-between;
@@ -300,10 +301,10 @@ footer {
   width: 100%;
   display: flex;
   justify-content: center;
-  align-items: center;
 }
 
 .fup {
+  top: 60px;
   position: relative;
   width: 1072px;
   height: 390px;
@@ -345,15 +346,17 @@ footer {
 }
 
 .adres {
-  position: relative;
-  position: absolute;
-  top: 0;
-  left: 0;
   width: 305px;
   height: 315px;
-  display: inline-block;
+  display: flex;
   flex-direction: column;
   justify-content: space-between;
+}
+
+.adres img {
+  width: 210px;
+  height: 100px;
+  object-fit: contain;
 }
 
 .adres ul {
@@ -368,6 +371,7 @@ footer {
   width: 305px;
   height: 320px;
   display: flex;
+  justify-content: space-between;
   flex-direction: column;
 }
 
@@ -491,6 +495,7 @@ footer {
     width: 78%;
     height: 84%;
     gap: 16px;
+    margin: 50px auto;
   }
 
   .cards img {
@@ -520,5 +525,93 @@ footer {
 
   .group3 {
     top: 55px;
-  }  
+  }
+
+  .ara {
+    width: 73%;
+    height: 20vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 auto 50px;
+  }
+
+  .ara h1 {
+    width: 80%;
+  }
+
+  main ul {
+    width: 70%;
+    height: 23vh;
+    flex-wrap: wrap;
+    row-gap: 25px;
+    margin: 0 auto 50px;
+  }
+
+  .food-cards {
+    height: 1610px;
+    width: 420px;
+    flex-direction: column;
+    gap: 24px;
+    margin: 0 auto 50px;
+  }
+
+  .fcardin {
+    width: 65vw;
+    height: 42vh;
+  }
+
+  .fcardin img {
+    width: 100%;
+    height: 35vh;
+    object-fit: contain;
+  }
+
+  footer {
+    width: 100%;
+    height: 1300px;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+  }
+
+  .fup {
+    flex-direction: column;
+    width: 76%;
+    height: 80%;
+    top: 80px;
+  }
+
+  .info {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+    height: 66%;
+  }
+
+  .adres {
+    height: 280px;
+  }
+
+  .adres img {
+    height: 75px;
+  }
+
+  .menu {
+    height: 300px;
+    position: static;
+  }
+
+  .insta {
+    height: 300px;
+    position: static;
+  }
+
+  .fdown {
+    width: 76%;
+    height: 70px;
+    bottom: 30px;
+  }
 }
